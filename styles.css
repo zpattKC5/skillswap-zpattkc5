@@ -1,1 +1,38 @@
-/* AI-generated stylesheet; feature styles will be added on a branch. */
+/* AI-generated layout and navigation styles. */
+:root {
+  font-family: system-ui, sans-serif;
+  color: #142b38;
+  background: #f4f8f7;
+  line-height: 1.6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 5vw, 5rem);
+  background: #fff;
+  border-bottom: 1px solid #dce8e4;
+}
+.brand { font-size: 1.5rem; font-weight: 800; text-decoration: none; color: #075b52; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+nav a { font-weight: 600; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 3px solid #ad5300; outline-offset: 4px; }
+main { max-width: 1200px; margin: auto; padding: 2rem clamp(1rem, 4vw, 3rem); }
+.hero { padding: clamp(2rem, 6vw, 5rem); background: #103d3a; color: white; border-radius: 1.25rem; }
+.hero h1 { max-width: 20ch; font-size: clamp(2rem, 5vw, 3.75rem); line-height: 1.15; margin: .5rem 0; }
+.hero p { max-width: 55ch; }
+.eyebrow { font-weight: 700; letter-spacing: .04em; }
+.primary-link { display: inline-block; padding: .75rem 1.2rem; background: #e4ffbb; color: #183b2e; border-radius: .5rem; font-weight: 700; text-decoration: none; }
+.offerings, .info-section { padding: 2rem 0; }
+.info-section { border-top: 1px solid #dce8e4; }
+.site-footer { background: #142b38; color: white; padding: 1.5rem; text-align: center; }
+@media (max-width: 560px) {
+  .site-header { align-items: flex-start; flex-direction: column; }
+  nav { gap: .6rem 1rem; }
+}
